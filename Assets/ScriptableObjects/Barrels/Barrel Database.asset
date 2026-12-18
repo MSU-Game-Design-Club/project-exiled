@@ -12,4 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 36097ba65f81e4a0ea6878d153559c8f, type: 3}
   m_Name: Barrel Database
   m_EditorClassIdentifier: Assembly-CSharp::ProjectExiled.BarrelDatabase
-  barrels: []
+  barrels:
+  - {fileID: 11400000, guid: 1eeacf313e4a44ab7b41177abcebd95b, type: 2}
