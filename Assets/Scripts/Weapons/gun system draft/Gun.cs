@@ -1,4 +1,5 @@
-namespace ProjectExiled;
+namespace ProjectExiled
+{
 
 using System;
     public enum Manufacturer
@@ -157,3 +158,4 @@ public class Gun
 // Spitfire nay refer to mag with firerate boost, 
 // Sharpsight may refer to Alpha since they embody precision, 
 // Revolver to pistol type
+}

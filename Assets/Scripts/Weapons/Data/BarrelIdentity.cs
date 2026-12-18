@@ -1,4 +1,5 @@
-namespace ProjectExiled;
+namespace ProjectExiled
+{
 using System;
 using UnityEngine;
 
@@ -33,4 +34,5 @@ public class BarrelIdentity : ScriptableObject//add drop weight and generate bar
     public PistolType PistolType => pistolType;
 
 
+}
 }

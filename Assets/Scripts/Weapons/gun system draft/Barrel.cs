@@ -1,4 +1,5 @@
-namespace ProjectExiled;
+namespace ProjectExiled
+{
 using System;
 
 //class is redundant, consider deletion
@@ -14,4 +15,5 @@ public class Barrel
     private string barrelId;
     private Manufacturer manufacturer;
     private string name;
+}
 }

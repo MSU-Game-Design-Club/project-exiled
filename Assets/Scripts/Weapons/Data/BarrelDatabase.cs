@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace ProjectExiled;
+namespace ProjectExiled
+{
 
 [CreateAssetMenu(menuName = "Weapons/Barrel Database")]
 public class BarrelDatabase : ScriptableObject
@@ -53,4 +54,5 @@ public class BarrelDatabase : ScriptableObject
         },
     };
     */
+}
 }
