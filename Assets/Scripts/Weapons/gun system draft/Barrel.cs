@@ -1,5 +1,7 @@
 namespace ProjectExiled;
 using System;
+
+//class is redundant, consider deletion
 public class Barrel
 {
     public string BarrelId { get; set; }

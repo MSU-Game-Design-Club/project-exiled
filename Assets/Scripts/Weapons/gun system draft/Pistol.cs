@@ -6,7 +6,10 @@ public enum PistolType
     HandCannon,
     
 }
-public class Pistol : Gun<T>
+public class Pistol : Gun
 {
+    public Pistol(Manufacturer barrel, Manufacturer magazine, Manufacturer grip)
+    : base(barrel, magazine, grip)
+        {}
     
 }

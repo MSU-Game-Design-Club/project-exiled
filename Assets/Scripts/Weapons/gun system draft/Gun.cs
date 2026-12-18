@@ -20,7 +20,7 @@ using System;
     Exotic
 }
 
-public class Gun<T>
+public class Gun
 {
 
     public enum StatType //Not sure if I'll need these
