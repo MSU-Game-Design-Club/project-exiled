@@ -24,6 +24,7 @@ public class BarrelIdentity : ScriptableObject//add drop weight and generate bar
     [SerializeField] private float projectileSpeed;
     [SerializeField] private Rarity rarity;
     [SerializeField] private PistolType pistolType;
+    [SerializeField] private Sprite sprite;
 
     public string BarrelId => barrelId;
     public string DisplayName => displayName;
@@ -32,6 +33,8 @@ public class BarrelIdentity : ScriptableObject//add drop weight and generate bar
     public float ProjectileSpeed => projectileSpeed;
     public Rarity Rarity => rarity;
     public PistolType PistolType => pistolType;
+    public Sprite Sprite => sprite;
+
 
 
 }
